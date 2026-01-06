@@ -47,8 +47,8 @@ if (isset($_SESSION['admin_id']) && isset($_SESSION['username']) && isset($_GET[
             </a>
         </div>
 
-        <div class="card main-blog-card mb-5 shadow-sm">
-            <img src="../upload/blog/<?=$post['cover_url'] ?>" class="card-img-top" alt="Cover Image" style="max-height: 500px; object-fit: cover;">
+        <div class="card main-blogfood-card mb-5 shadow-sm">
+            <img src="../upload/blogfood/<?=$post['cover_url'] ?>" class="card-img-top" alt="Cover Image" style="max-height: 500px; object-fit: cover;">
             
             <div class="card-body">
                 <h1 class="card-title fw-bold mb-4"><?= htmlspecialchars($post['post_title']) ?></h1>

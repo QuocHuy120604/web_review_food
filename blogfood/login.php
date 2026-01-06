@@ -118,7 +118,7 @@
 			<!-- LINKS -->
 			<div class="text-center mt-3">
 				<a href="signup.php" class="food-link">Đăng ký</a> |
-				<a href="blog.php" class="food-link">Xem đánh giá</a>
+				<a href="blogfood.php" class="food-link">Xem đánh giá</a>
 			</div>
 
 			<div class="text-center mt-2">

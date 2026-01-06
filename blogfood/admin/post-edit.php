@@ -21,7 +21,7 @@ if (isset($_SESSION['admin_id']) && isset($_SESSION['username']) && isset($_GET[
       $key = "hhdsfs1263z";
       include "inc/side-nav.php"; 
       
-      // db_conn nằm ở thư mục cha (blog) -> dùng ../
+      // db_conn nằm ở thư mục cha (blogfood) -> dùng ../
       include_once("../db_conn.php");
 
       // Thư mục model nằm ngay trong admin -> gọi trực tiếp model/
@@ -76,7 +76,7 @@ if (isset($_SESSION['admin_id']) && isset($_SESSION['username']) && isset($_GET[
             <input type="file" 
                    class="form-control"
                    name="cover">
-             <img src="../upload/blog/<?=$post['cover_url']?>" width="200" class="mt-2">
+             <img src="../upload/blogfood/<?=$post['cover_url']?>" width="200" class="mt-2">
           </div>
           <div class="mb-3">
             <label class="form-label">Text</label>

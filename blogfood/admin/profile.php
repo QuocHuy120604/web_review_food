@@ -7,7 +7,7 @@ if (isset($_SESSION['admin_id']) && isset($_SESSION['username'])) {
     $current_page = 'profile.php'; // Để highlight menu trong side-nav.php
 
     // Đường dẫn chính xác theo cấu trúc thư mục của bạn
-    include_once("../db_conn.php");        // Ra ngoài admin/ để vào blog/db_conn.php
+    include_once("../db_conn.php");        // Ra ngoài admin/ để vào blogfood/db_conn.php
     include_once("model/Admin.php");       // Vào admin/model/Admin.php
     
     $admin = getByID($conn, $_SESSION['admin_id']);

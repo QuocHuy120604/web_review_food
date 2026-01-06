@@ -61,7 +61,7 @@ if (isset($_SESSION['admin_id']) && isset($_SESSION['username'])) {
             <tr>
               <th scope="row"><?=$post['post_id'] ?></th>
               <td>
-                  <img src="../upload/blog/<?=$post['cover_url']?>" width="80">
+                  <img src="../upload/blogfood/<?=$post['cover_url']?>" width="80">
               </td>
               <td><a href="single_post.php?post_id=<?=$post['post_id'] ?>"><?=$post['post_title'] ?></a></td>
               <td><?=$category['category']?></td>
@@ -86,7 +86,31 @@ if (isset($_SESSION['admin_id']) && isset($_SESSION['username'])) {
      </div>
 
      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-</body>
+    <!-- Chatbot Toggle Button -->
+    <div id="chatbot-toggle">
+        <i class="fa fa-comments"></i>
+    </div>
+
+    <!-- Chatbot Container -->
+    <div id="chatbot-container">
+        <div id="chatbot-header">
+            Bot Ẩm Thực 🍲
+            <button id="chatbot-close">&times;</button>
+        </div>
+        <div id="chatbot-messages"></div>
+        <div id="chatbot-input-area">
+            <input type="text" id="chatbot-input" placeholder="Hỏi mình về món ngon nào...">
+            <button id="chatbot-send">
+                <i class="fa fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Load Font Awesome, CSS & JS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+    <script src="js/chatbot.js"></script>
+    </body>
 </html>
 <?php 
 } else {

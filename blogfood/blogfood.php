@@ -65,7 +65,7 @@ $categories = get5Categories($conn);
             <?php foreach ($posts as $post) { ?>
                 <div class="col-md-4 mb-4">
                     <div class="card food-card h-100 shadow-sm">
-                        <img src="upload/blog/<?=$post['cover_url']?>" class="card-img-top" alt="food" style="height: 200px; object-fit: cover;">
+                        <img src="upload/blogfood/<?=$post['cover_url']?>" class="card-img-top" alt="food" style="height: 200px; object-fit: cover;">
                         
                         <div class="card-body">
                             <h5 class="card-title fw-bold text-truncate"><?=$post['post_title']?></h5>
@@ -78,7 +78,7 @@ $categories = get5Categories($conn);
                             ?>
                             <p class="card-text text-muted small"><?=$p?></p>
 
-                            <a href="blog-view.php?post_id=<?=$post['post_id']?>" class="btn btn-danger btn-sm w-100 mb-3">Xem chi tiết</a>
+                            <a href="blogfood-view.php?post_id=<?=$post['post_id']?>" class="btn btn-danger btn-sm w-100 mb-3">Xem chi tiết</a>
 
                             <div class="d-flex justify-content-between align-items-center border-top pt-2">
                                 <div class="likes-area">
@@ -144,5 +144,29 @@ $(document).ready(function(){
 });
 </script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Chatbot Toggle Button -->
+    <div id="chatbot-toggle">
+        <i class="fa fa-comments"></i>
+    </div>
+
+    <!-- Chatbot Container -->
+    <div id="chatbot-container">
+        <div id="chatbot-header">
+            Bot Ẩm Thực 🍲
+            <button id="chatbot-close">&times;</button>
+        </div>
+        <div id="chatbot-messages"></div>
+        <div id="chatbot-input-area">
+            <input type="text" id="chatbot-input" placeholder="Hỏi mình về món ngon nào...">
+            <button id="chatbot-send">
+                <i class="fa fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Load Font Awesome, CSS & JS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+    <script src="js/chatbot.js"></script>
 </body>
 </html>

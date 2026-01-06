@@ -27,7 +27,7 @@ if (isset($_SESSION['admin_id']) && isset($_SESSION['username'])) {
       $image_name = $_FILES['cover']['name'];
 
       if($cu != "default.jpg" && $image_name != ""){
-           $clocation = "../../upload/blog/".$cu;
+           $clocation = "../../upload/blogfood/".$cu;
 
            // delete the img
            if (!unlink($clocation)) {
@@ -53,7 +53,7 @@ if (isset($_SESSION['admin_id']) && isset($_SESSION['username'])) {
 
               if (in_array($image_ex, $allowed_exs )) {
                   $new_image_name = uniqid("COVER-", true).'.'.$image_ex;
-                  $image_path = '../../upload/blog/'.$new_image_name;
+                  $image_path = '../../upload/blogfood/'.$new_image_name;
                   move_uploaded_file($image_temp, $image_path);
 
                   $sql = "UPDATE post SET post_title=?, post_text=?,cover_url=? WHERE post_id=?";
